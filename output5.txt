@@ -1,0 +1,2 @@
+Enter a string:
+Reversed string: semag oediv ekil I dna seuqraM si eman ym ,iH

@@ -1,0 +1,3 @@
+Enter number of elements:
+Enter the elements:
+Maximum value is: 262
